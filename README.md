@@ -47,8 +47,7 @@ Jika tidak, data **tidak akan tersimpan** atau dapat masuk ke tabel yang salah.
 1. **Clone repository ini:**
 
    ```bash
-   git clone https://github.com/username/bali-tourism-ai-guide.git
-   cd bali-tourism-ai-guide
+   git clone https://github.com/AnantaWijaya14/chatbot-ananta-BaliTourismAIGuide.git
    ```
 
 2. **Buat virtual environment (opsional tapi direkomendasikan):**
