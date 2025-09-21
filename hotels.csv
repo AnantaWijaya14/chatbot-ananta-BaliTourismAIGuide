@@ -1,0 +1,201 @@
+name,location,star_rating,price_per_night,description
+Grand Hostel 1,Seminyak,1,786262,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Royal Lodge 2,Sanur,5,6425735,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Royal Lodge 3,Jimbaran,2,5473928,Resort eksklusif dengan layanan premium dan restoran internasional.
+Modern Stay 4,Sanur,4,6016894,Hotel modern dengan desain minimalis dan layanan ramah.
+Royal Suites 5,Kuta,5,3759113,Resort eksklusif dengan layanan premium dan restoran internasional.
+The Resort 6,Ubud,1,6278228,Hostel ramah untuk backpacker dengan suasana santai.
+Paradise Suites 7,Jimbaran,1,799821,Villa pribadi dengan layanan butler dan kolam renang.
+Modern Stay 8,Tabanan,4,5056571,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Lodge 9,Denpasar,2,5201674,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Paradise Escape 10,Sanur,1,9855009,Penginapan unik dengan konsep budaya lokal dan modern.
+Prime Resort 11,Sanur,2,2855874,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Hotel 12,Jimbaran,4,9846913,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Resort 13,Kuta,4,5090711,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Lodge 14,Nusa Dua,4,8068690,Penginapan unik dengan konsep budaya lokal dan modern.
+Royal Hostel 15,Tabanan,4,6834932,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Prime Hostel 16,Tabanan,1,1515894,Hostel ramah untuk backpacker dengan suasana santai.
+Serene Suites 17,Ubud,2,2416562,Hostel ramah untuk backpacker dengan suasana santai.
+Comfort Haven 18,Sanur,4,9408758,Hostel ramah untuk backpacker dengan suasana santai.
+Grand Hotel 19,Tabanan,3,9423537,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Serene Villa 20,Tabanan,2,6394891,Penginapan unik dengan konsep budaya lokal dan modern.
+Royal Villa 21,Ubud,5,6276506,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Inn 22,Denpasar,2,1033583,Hotel modern dengan desain minimalis dan layanan ramah.
+Royal Haven 23,Uluwatu,4,747576,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Paradise Hostel 24,Tabanan,5,9074127,Villa pribadi dengan layanan butler dan kolam renang.
+Serene Hotel 25,Kuta,3,3169487,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Lodge 26,Canggu,5,5146069,Resort eksklusif dengan layanan premium dan restoran internasional.
+Luxury Resort 27,Ubud,3,3516403,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Paradise Haven 28,Uluwatu,5,5045197,Hotel modern dengan desain minimalis dan layanan ramah.
+The Hotel 29,Uluwatu,2,3983926,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Elegant Hotel 30,Denpasar,2,8026504,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Grand Stay 31,Kuta,2,5467965,Penginapan unik dengan konsep budaya lokal dan modern.
+Elegant Stay 32,Jimbaran,4,4119857,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Royal Inn 33,Denpasar,1,3133263,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Prime Resort 34,Ubud,2,265704,Hotel modern dengan desain minimalis dan layanan ramah.
+Royal Resort 35,Nusa Dua,3,1717142,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Paradise Haven 36,Jimbaran,2,6189382,Hostel ramah untuk backpacker dengan suasana santai.
+Serene Haven 37,Uluwatu,1,7127667,Villa pribadi dengan layanan butler dan kolam renang.
+Serene Hotel 38,Ubud,1,2916481,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Suites 39,Uluwatu,4,8484923,Hostel ramah untuk backpacker dengan suasana santai.
+Luxury Resort 40,Denpasar,5,2956578,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Elegant Hotel 41,Ubud,5,5726316,Hotel modern dengan desain minimalis dan layanan ramah.
+Royal Haven 42,Jimbaran,5,3249999,Hotel modern dengan desain minimalis dan layanan ramah.
+Serene Hotel 43,Jimbaran,3,7616269,Penginapan unik dengan konsep budaya lokal dan modern.
+The Hostel 44,Denpasar,3,388612,Hotel modern dengan desain minimalis dan layanan ramah.
+Prime Lodge 45,Canggu,2,8245289,Hostel ramah untuk backpacker dengan suasana santai.
+Elegant Escape 46,Tabanan,3,7515284,Hotel modern dengan desain minimalis dan layanan ramah.
+Comfort Suites 47,Canggu,3,6111391,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Royal Hostel 48,Seminyak,4,8561868,Resort eksklusif dengan layanan premium dan restoran internasional.
+The Resort 49,Jimbaran,4,9697012,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Escape 50,Tabanan,3,3867980,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Paradise Stay 51,Tabanan,3,4084033,Villa pribadi dengan layanan butler dan kolam renang.
+Comfort Hostel 52,Uluwatu,4,1573838,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Luxury Hostel 53,Uluwatu,3,9065960,Resort eksklusif dengan layanan premium dan restoran internasional.
+Comfort Resort 54,Sanur,2,4334919,Penginapan unik dengan konsep budaya lokal dan modern.
+Prime Resort 55,Ubud,1,9086334,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Escape 56,Tabanan,2,8492042,Villa pribadi dengan layanan butler dan kolam renang.
+Comfort Hotel 57,Uluwatu,1,8441160,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Modern Haven 58,Uluwatu,3,4445557,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Royal Escape 59,Seminyak,5,7109015,Hostel ramah untuk backpacker dengan suasana santai.
+Luxury Inn 60,Sanur,3,8359165,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Luxury Stay 61,Sanur,1,156981,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Royal Stay 62,Nusa Dua,2,8674382,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Serene Villa 63,Kuta,1,8285276,Hotel modern dengan desain minimalis dan layanan ramah.
+Modern Haven 64,Canggu,4,3874388,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Elegant Inn 65,Seminyak,4,334032,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Grand Suites 66,Denpasar,5,8427022,Penginapan unik dengan konsep budaya lokal dan modern.
+Paradise Lodge 67,Uluwatu,1,833491,Villa pribadi dengan layanan butler dan kolam renang.
+Paradise Hostel 68,Denpasar,1,5150120,Hostel ramah untuk backpacker dengan suasana santai.
+Grand Hostel 69,Denpasar,3,1415658,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Elegant Hotel 70,Denpasar,4,4120075,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Royal Suites 71,Denpasar,5,1489486,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Elegant Stay 72,Sanur,4,6784409,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Elegant Hostel 73,Kuta,4,464901,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Elegant Lodge 74,Denpasar,5,4150845,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+The Escape 75,Jimbaran,1,8390027,Hotel modern dengan desain minimalis dan layanan ramah.
+The Villa 76,Jimbaran,3,263037,Villa pribadi dengan layanan butler dan kolam renang.
+Elegant Suites 77,Denpasar,5,4281893,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Grand Suites 78,Uluwatu,2,9191580,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Elegant Suites 79,Nusa Dua,4,9054372,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Stay 80,Canggu,5,6818844,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Modern Inn 81,Canggu,2,6357617,Hotel modern dengan desain minimalis dan layanan ramah.
+Serene Inn 82,Nusa Dua,1,7223606,Penginapan unik dengan konsep budaya lokal dan modern.
+Prime Stay 83,Ubud,2,3090463,Villa pribadi dengan layanan butler dan kolam renang.
+Grand Resort 84,Denpasar,4,8770983,Hotel modern dengan desain minimalis dan layanan ramah.
+Luxury Lodge 85,Seminyak,3,9098540,Hotel modern dengan desain minimalis dan layanan ramah.
+Serene Resort 86,Nusa Dua,1,9242662,Villa pribadi dengan layanan butler dan kolam renang.
+Elegant Escape 87,Seminyak,2,7543403,Hotel modern dengan desain minimalis dan layanan ramah.
+Luxury Hostel 88,Seminyak,1,1172032,Resort eksklusif dengan layanan premium dan restoran internasional.
+The Villa 89,Kuta,5,2261312,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Modern Stay 90,Canggu,3,2555353,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Grand Haven 91,Denpasar,3,7643195,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Comfort Suites 92,Denpasar,3,7656783,Villa pribadi dengan layanan butler dan kolam renang.
+Serene Resort 93,Tabanan,5,3204183,Resort eksklusif dengan layanan premium dan restoran internasional.
+The Hotel 94,Denpasar,5,343965,Hostel ramah untuk backpacker dengan suasana santai.
+Comfort Haven 95,Canggu,1,7044585,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Prime Villa 96,Tabanan,5,7757037,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Grand Hostel 97,Ubud,2,7844551,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+The Hotel 98,Seminyak,1,8010657,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Serene Stay 99,Seminyak,5,7114784,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Prime Stay 100,Seminyak,5,1121514,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Serene Villa 101,Tabanan,3,7901546,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Hostel 102,Ubud,2,7449364,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Luxury Suites 103,Jimbaran,5,6166622,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Grand Escape 104,Sanur,2,7884299,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Luxury Suites 105,Jimbaran,5,486792,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Royal Resort 106,Denpasar,2,8560629,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Grand Suites 107,Nusa Dua,5,1452752,Hotel modern dengan desain minimalis dan layanan ramah.
+The Haven 108,Nusa Dua,4,8558001,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Hotel 109,Canggu,3,9132018,Penginapan unik dengan konsep budaya lokal dan modern.
+Royal Hostel 110,Sanur,3,5630504,Resort eksklusif dengan layanan premium dan restoran internasional.
+The Hotel 111,Nusa Dua,5,3276131,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+The Resort 112,Nusa Dua,4,1676867,Villa pribadi dengan layanan butler dan kolam renang.
+Royal Villa 113,Jimbaran,1,8192502,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Haven 114,Nusa Dua,2,8446202,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Hotel 115,Sanur,2,7237665,Villa pribadi dengan layanan butler dan kolam renang.
+Serene Lodge 116,Canggu,2,1099926,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Paradise Stay 117,Tabanan,2,3824136,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Paradise Stay 118,Uluwatu,3,9875138,Hotel modern dengan desain minimalis dan layanan ramah.
+Comfort Hotel 119,Tabanan,4,1440693,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Elegant Escape 120,Canggu,5,2316453,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Grand Escape 121,Uluwatu,2,6173309,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+The Inn 122,Uluwatu,2,1073459,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Elegant Escape 123,Seminyak,3,446877,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Lodge 124,Seminyak,1,6657091,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Prime Stay 125,Sanur,4,3867443,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Prime Villa 126,Canggu,3,4043551,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Modern Hostel 127,Sanur,4,7195418,Hotel modern dengan desain minimalis dan layanan ramah.
+Elegant Hostel 128,Tabanan,2,5311182,Villa pribadi dengan layanan butler dan kolam renang.
+Elegant Hotel 129,Denpasar,2,347542,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Modern Hotel 130,Jimbaran,5,1059909,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Royal Suites 131,Uluwatu,3,8054045,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Modern Inn 132,Kuta,2,8652393,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Grand Hotel 133,Denpasar,2,2593479,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Prime Hostel 134,Sanur,2,7273010,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Serene Resort 135,Sanur,1,1601387,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Elegant Haven 136,Jimbaran,1,6747037,Hotel modern dengan desain minimalis dan layanan ramah.
+Luxury Escape 137,Uluwatu,1,1632380,Penginapan unik dengan konsep budaya lokal dan modern.
+Grand Resort 138,Nusa Dua,5,6577114,Hotel modern dengan desain minimalis dan layanan ramah.
+Serene Hostel 139,Denpasar,1,2582813,Resort eksklusif dengan layanan premium dan restoran internasional.
+Royal Hostel 140,Nusa Dua,5,9334301,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Modern Haven 141,Nusa Dua,1,1841530,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Modern Suites 142,Uluwatu,5,4208794,Resort eksklusif dengan layanan premium dan restoran internasional.
+Modern Stay 143,Sanur,3,2680329,Resort eksklusif dengan layanan premium dan restoran internasional.
+Grand Haven 144,Denpasar,4,788025,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Serene Villa 145,Uluwatu,5,7935922,Villa pribadi dengan layanan butler dan kolam renang.
+Paradise Inn 146,Kuta,3,2006611,Hotel modern dengan desain minimalis dan layanan ramah.
+Grand Stay 147,Tabanan,4,5182001,Villa pribadi dengan layanan butler dan kolam renang.
+Prime Resort 148,Ubud,5,6258321,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Serene Hotel 149,Tabanan,2,5791220,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Escape 150,Sanur,5,4452381,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Elegant Escape 151,Nusa Dua,1,7904503,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Grand Suites 152,Ubud,5,5475959,Resort eksklusif dengan layanan premium dan restoran internasional.
+Paradise Villa 153,Uluwatu,5,431946,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Modern Inn 154,Ubud,1,5257453,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Royal Resort 155,Uluwatu,2,5252312,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Grand Resort 156,Uluwatu,1,2196842,Hotel modern dengan desain minimalis dan layanan ramah.
+Paradise Inn 157,Tabanan,4,5939467,Villa pribadi dengan layanan butler dan kolam renang.
+Prime Villa 158,Tabanan,5,4359994,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Paradise Resort 159,Uluwatu,5,1672434,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Paradise Stay 160,Kuta,2,841504,Villa pribadi dengan layanan butler dan kolam renang.
+Royal Inn 161,Denpasar,5,4377981,Hostel ramah untuk backpacker dengan suasana santai.
+Paradise Haven 162,Nusa Dua,2,9214664,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Serene Escape 163,Canggu,3,5454809,Hotel modern dengan desain minimalis dan layanan ramah.
+Serene Haven 164,Ubud,1,6349632,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Serene Lodge 165,Nusa Dua,1,6416628,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Comfort Stay 166,Tabanan,3,5871926,Resort eksklusif dengan layanan premium dan restoran internasional.
+Grand Suites 167,Tabanan,5,6760658,Resort eksklusif dengan layanan premium dan restoran internasional.
+Prime Suites 168,Seminyak,1,6288288,Hostel ramah untuk backpacker dengan suasana santai.
+Comfort Lodge 169,Uluwatu,3,5091542,Hotel modern dengan desain minimalis dan layanan ramah.
+Elegant Escape 170,Seminyak,1,4124323,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+The Hostel 171,Kuta,1,8552929,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Modern Suites 172,Nusa Dua,1,3620060,Penginapan unik dengan konsep budaya lokal dan modern.
+Comfort Hotel 173,Seminyak,2,4452351,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Luxury Haven 174,Denpasar,4,8296424,Villa pribadi dengan layanan butler dan kolam renang.
+Luxury Escape 175,Uluwatu,3,856166,Hostel ramah untuk backpacker dengan suasana santai.
+Royal Inn 176,Nusa Dua,4,298195,Hostel ramah untuk backpacker dengan suasana santai.
+Prime Hotel 177,Nusa Dua,5,9685466,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+The Stay 178,Denpasar,4,3867136,Hotel modern dengan desain minimalis dan layanan ramah.
+Elegant Suites 179,Canggu,2,9036137,Penginapan unik dengan konsep budaya lokal dan modern.
+Elegant Lodge 180,Ubud,2,4032645,Hotel modern dengan desain minimalis dan layanan ramah.
+Paradise Lodge 181,Jimbaran,4,5847714,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Prime Suites 182,Sanur,5,9137776,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Modern Villa 183,Kuta,1,4296062,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Grand Villa 184,Uluwatu,4,3443443,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Royal Resort 185,Sanur,5,3975192,Resort eksklusif dengan layanan premium dan restoran internasional.
+Serene Stay 186,Denpasar,1,7090859,Hotel modern dengan desain minimalis dan layanan ramah.
+Royal Stay 187,Tabanan,5,3872399,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Comfort Hostel 188,Canggu,4,7289128,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+The Hostel 189,Seminyak,4,7099644,Hostel ramah untuk backpacker dengan suasana santai.
+Luxury Villa 190,Denpasar,2,711632,Penginapan unik dengan konsep budaya lokal dan modern.
+Serene Haven 191,Jimbaran,3,6870111,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Comfort Suites 192,Seminyak,3,2927580,Hotel keluarga dengan kolam renang besar dan dekat pantai.
+Prime Stay 193,Kuta,2,912987,Penginapan unik dengan konsep budaya lokal dan modern.
+Elegant Resort 194,Nusa Dua,3,6834378,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Luxury Suites 195,Jimbaran,5,4272526,Resort bernuansa alam dengan pemandangan sawah dan sungai.
+Luxury Resort 196,Sanur,4,3431700,Hotel mewah dengan pemandangan indah dan fasilitas lengkap.
+Serene Inn 197,Canggu,3,1114447,Hotel bisnis dengan ruang meeting dan akses transportasi mudah.
+Prime Lodge 198,Kuta,5,4548625,Resort eksklusif dengan layanan premium dan restoran internasional.
+Grand Lodge 199,Canggu,3,9678865,Hotel budget yang nyaman dan strategis dekat tempat wisata.
+Comfort Stay 200,Denpasar,1,3249538,Hotel modern dengan desain minimalis dan layanan ramah.

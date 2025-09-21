@@ -1,0 +1,12 @@
+entity_type,entity_id,user_name,rating,comment
+attraction,1,Samantha,5,Pemandangan sunset di Tanah Lot benar-benar memukau!
+attraction,8,David,4,"Kuta Beach ramai, tapi seru untuk surfing."
+attraction,15,Lina,5,"Trekking di Mount Batur sangat berkesan, pemandangannya luar biasa!"
+attraction,21,Yuki,4,"Bali Safari menyenangkan untuk keluarga, banyak pertunjukan menarik."
+hotel,1,Michael,5,The Legian Bali sangat mewah dan nyaman.
+hotel,3,Anna,5,Pengalaman menginap yang luar biasa di Four Seasons.
+hotel,8,Sarah,4,Capsule Hostel bersih dan cocok untuk backpacker.
+hotel,9,Ricky,4,Aston Denpasar memiliki lokasi strategis dan kamar nyaman.
+restaurant,1,Andi,5,Bebek Crispy di sini luar biasa enak dan renyah.
+restaurant,4,Bella,4,Seafood segar dan pemandangan pantai memukau.
+restaurant,8,Nina,5,Earth Cafe punya menu vegan yang lezat dan sehat.
