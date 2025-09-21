@@ -1,0 +1,15 @@
+# Web Framework
+streamlit
+
+# Data Processing
+pandas>=2.0.0
+
+# Visualization
+plotly>=5.15.0
+folium>=0.15.0
+streamlit-folium>=0.15.0
+
+# LangChain and Google Gemini
+langchain>=0.2.0
+langchain-google-genai>=2.1.0
+langgraph>=0.0.30
