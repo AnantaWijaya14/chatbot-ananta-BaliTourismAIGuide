@@ -42,7 +42,7 @@ Jika tidak, data **tidak akan tersimpan** atau dapat masuk ke tabel yang salah.
 
 ---
 
-## 🔧 Instalasi
+## Instalasi
 
 1. **Clone repository ini:**
 
