@@ -1,4 +1,4 @@
-# 🌴 Bali Tourism AI Guide
+# Bali Tourism AI Guide
 
 Bali merupakan salah satu destinasi wisata paling populer di dunia dengan jutaan wisatawan yang berkunjung setiap tahunnya. Keanekaragaman tempat wisata, mulai dari pura bersejarah, pantai yang memukau, pegunungan yang menantang, hingga event budaya yang kaya akan tradisi, menjadikan Bali memiliki daya tarik yang sangat besar. Namun, banyak wisatawan seringkali mengalami kesulitan dalam menemukan informasi yang lengkap, akurat, dan terkini mengenai destinasi yang ingin mereka kunjungi. Oleh karena itu, Bali Tourism AI Guide hadir sebagai solusi inovatif berupa chatbot berbasis kecerdasan buatan (AI) yang dirancang untuk membantu wisatawan dalam merencanakan perjalanan dengan lebih mudah dan efisien. Aplikasi ini mengintegrasikan data seputar tempat wisata, hotel, restoran, event budaya, dan ulasan pengunjung, serta memanfaatkan teknologi Google Gemini dan LangChain untuk memberikan rekomendasi yang cepat, relevan, dan personal. Dengan adanya fitur unggah data melalui CSV, chatbot ini juga dapat terus diperbarui dan disesuaikan dengan perkembangan terbaru di dunia pariwisata Bali, sehingga menjadi asisten digital yang dapat diandalkan bagi wisatawan maupun pelaku industri pariwisata.
 
@@ -11,7 +11,7 @@ Dibangun menggunakan:
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 - **Rekomendasi Tempat Wisata:** Cari destinasi terbaik berdasarkan lokasi, kategori, dan harga tiket.
 - **Informasi Hotel:** Temukan hotel sesuai budget dan rating bintang.
@@ -21,7 +21,7 @@ Dibangun menggunakan:
 
 ---
 
-## 💾 Menambahkan Data Baru via CSV
+## Menambahkan Data Baru via CSV
 
 Aplikasi ini memungkinkan penambahan data baru melalui **file CSV**.  
 Namun, **penting** untuk memilih **tabel tujuan yang sesuai** sebelum mengunggah file agar data masuk ke tempat yang benar.
@@ -71,7 +71,7 @@ Jika tidak, data **tidak akan tersimpan** atau dapat masuk ke tabel yang salah.
 
 ---
 
-## 📊 Contoh promt Chatbot
+## Contoh promt Chatbot
 
 - "Rekomendasikan 5 tempat wisata gratis di Bali."
 - "Cari hotel di Ubud dengan harga di bawah Rp3.000.000 dan rating minimal 4."
@@ -80,7 +80,7 @@ Jika tidak, data **tidak akan tersimpan** atau dapat masuk ke tabel yang salah.
 
 ---
 
-## 🛣 Roadmap Pengembangan
+## Roadmap Pengembangan
 
 - [x] Integrasi LangChain dan Gemini
 - [x] Fitur upload CSV
@@ -90,7 +90,7 @@ Jika tidak, data **tidak akan tersimpan** atau dapat masuk ke tabel yang salah.
 
 ---
 
-## 📌 Catatan Penting
+## Catatan Penting
 
 - Selalu pastikan file CSV Anda memiliki **header yang benar** sesuai dengan struktur tabel database.
 - Cek preview CSV di aplikasi sebelum klik tombol **Import**.
